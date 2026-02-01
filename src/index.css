@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: 'Outfit', sans-serif;
+}
+
+:root{
+  --accent-color: #663399;
+}
+
+.btn-primary-header{
+  background-color:white;
+  color:black;
+}
+
+.btn-primary-header:hover{
+  color : red;
+  background-color: #14079C ;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-header svg {
+  stroke: currentColor;
+}
+
